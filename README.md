@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Foothold: Job & Internship Portal
 
 A full-stack portal where students find jobs and internships, recruiters post listings and review applicants, and admins manage the platform.
@@ -129,3 +130,7 @@ curl "localhost:8080/api/jobs?type=INTERNSHIP&location=bengaluru"
 ## Ideas to extend
 
 Resume file upload, email notifications on status changes, saved jobs, password reset, Docker Compose, and deployment (Render or AWS for the API, Vercel for the frontend).
+=======
+# Job-Internship-Portal
+A full-stack Job &amp; Internship Portal built using React.js, Java, Spring Boot, and MySQL. The platform allows students to explore job and internship opportunities, apply for positions, and track application status.
+>>>>>>> 386a132c93295959f246d81fc64ffcaccdceecf5
